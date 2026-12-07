@@ -1,0 +1,4 @@
+.\output\asm_example1.bin: 716 bytes
+.\output\asm_example2.bin: 796 bytes
+.\output\asm_example3.bin: 884 bytes
+.\output\asm_example4.bin: 2380 bytes

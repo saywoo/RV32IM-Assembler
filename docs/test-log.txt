@@ -1,0 +1,21 @@
+test_absolute_alignment_above_16 (__main__.AssemblerTest.test_absolute_alignment_above_16) ... ok
+test_aliases (__main__.AssemblerTest.test_aliases) ... ok
+test_all_56_real_instructions (__main__.AssemblerTest.test_all_56_real_instructions) ... ok
+test_branch_and_jump_boundaries (__main__.AssemblerTest.test_branch_and_jump_boundaries) ... ok
+test_cli (__main__.AssemblerTest.test_cli) ... ok
+test_data_boundaries (__main__.AssemblerTest.test_data_boundaries) ... ok
+test_errors (__main__.AssemblerTest.test_errors) ... ok
+test_forward_li_and_equ (__main__.AssemblerTest.test_forward_li_and_equ) ... ok
+test_known_words (__main__.AssemblerTest.test_known_words) ... ok
+test_la_and_call_execution (__main__.AssemblerTest.test_la_and_call_execution) ... ok
+test_la_signed_low_carry (__main__.AssemblerTest.test_la_signed_low_carry) ... ok
+test_li_boundaries_and_random (__main__.AssemblerTest.test_li_boundaries_and_random) ... ok
+test_provided_examples (__main__.AssemblerTest.test_provided_examples) ... ok
+test_register_and_csr_names (__main__.AssemblerTest.test_register_and_csr_names) ... ok
+test_section_layout_and_bss (__main__.AssemblerTest.test_section_layout_and_bss) ... ok
+test_strings_comments_and_expressions (__main__.AssemblerTest.test_strings_comments_and_expressions) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 8.029s
+
+OK

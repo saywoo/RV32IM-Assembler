@@ -1,0 +1,18 @@
+[
+  {
+    "example": 1,
+    "source": "https://github.com/locket0115/RV32IM-Assembler/blob/6ee1a3e90afeb223b3cbe85702bc8ac8e50547f8/output/asm_example1.bin",
+    "size": 716,
+    "ours_sha256": "5c9f9c669211ed4f4d044d3d36e1e85981c4f537fe287070afb8ab15af8c7f93",
+    "reference_sha256": "5c9f9c669211ed4f4d044d3d36e1e85981c4f537fe287070afb8ab15af8c7f93",
+    "bytes_equal": true
+  },
+  {
+    "example": 2,
+    "source": "https://github.com/locket0115/RV32IM-Assembler/blob/6ee1a3e90afeb223b3cbe85702bc8ac8e50547f8/output/asm_example2.bin",
+    "size": 796,
+    "ours_sha256": "bf4dc2a0d47b7603cef7470c256bb575e19462b7aa5983a1ec5b282fc7322f0d",
+    "reference_sha256": "bf4dc2a0d47b7603cef7470c256bb575e19462b7aa5983a1ec5b282fc7322f0d",
+    "bytes_equal": true
+  }
+]

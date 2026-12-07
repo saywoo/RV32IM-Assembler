@@ -1,0 +1,1 @@
+SKIP: clang and llvm-objcopy are required

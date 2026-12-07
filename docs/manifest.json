@@ -1,0 +1,62 @@
+[
+  {
+    "path": "examples/asm_example1.s",
+    "bytes": 8581,
+    "sha256": "01d0f8ff3c94c27b523cd382dc9c2af6c2decc25e134d067eff6a1ffbab166f1"
+  },
+  {
+    "path": "examples/asm_example2.s",
+    "bytes": 8441,
+    "sha256": "12488278bb804eac096dceb341c30ca7a678f633f402bc7f0b10d8f7a9d74deb"
+  },
+  {
+    "path": "examples/asm_example3.s",
+    "bytes": 9544,
+    "sha256": "a04d8541aa1057c91f84e105365cfa98592b9a6191cf1ad843624c59edc40b17"
+  },
+  {
+    "path": "examples/asm_example4.s",
+    "bytes": 18665,
+    "sha256": "96ab6ebbeb331d8eb24d291b9ad79226b4a10505e2a5ef0850adb0997c621992"
+  },
+  {
+    "path": "output/asm_example1.bin",
+    "bytes": 716,
+    "sha256": "5c9f9c669211ed4f4d044d3d36e1e85981c4f537fe287070afb8ab15af8c7f93"
+  },
+  {
+    "path": "output/asm_example1.lst",
+    "bytes": 13606,
+    "sha256": "7407a46db926f7c168e87f1a3c809d60feb638a2d8397754c6d03482047a5097"
+  },
+  {
+    "path": "output/asm_example2.bin",
+    "bytes": 796,
+    "sha256": "bf4dc2a0d47b7603cef7470c256bb575e19462b7aa5983a1ec5b282fc7322f0d"
+  },
+  {
+    "path": "output/asm_example2.lst",
+    "bytes": 13890,
+    "sha256": "2c54a737e863c179a5fc6b43c517014d53da1c729ba97c8c7d8705d50c898581"
+  },
+  {
+    "path": "output/asm_example3.bin",
+    "bytes": 884,
+    "sha256": "94f14182674b7642e173f44c4f7414a0214d8200211168b0514757ae1e79db7d"
+  },
+  {
+    "path": "output/asm_example3.lst",
+    "bytes": 15690,
+    "sha256": "a5fbebe2ac39c6f2202e998509cbec5de4fea55a451a4f03f80c2ad13dfa4ee0"
+  },
+  {
+    "path": "output/asm_example4.bin",
+    "bytes": 2380,
+    "sha256": "4ae0d8482467f67391d0f2e6ea3c61480a2b6d4eb0571c9b88f69ced6be00584"
+  },
+  {
+    "path": "output/asm_example4.lst",
+    "bytes": 37819,
+    "sha256": "d783e67b28c88d3abafe0e9a5cace06145360f4eba41a21a2cf0b92a5fa1983f"
+  }
+]
